@@ -1,4 +1,5 @@
-![Screenshot (66)](https://user-images.githubusercontent.com/73143747/170764832-fcaaa94b-8894-4515-a6f6-ca8cabd101a5.png)
+![Screenshot (67)](https://user-images.githubusercontent.com/73143747/170780391-0fefa7e0-324d-4dc8-a484-df6b7f29d308.png)
+
 
 ##  `users`
 
@@ -17,10 +18,11 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key |
+| name | varchar | not null |
 | address | varchar | 
 | city | varchar | not null |
 | state | varchar | not null |
-| name | varchar | not null |
+| description | text | not null |
 | tuition | int | not null |
 | public | boolean | defaultValue: false |
 | private | boolean | defaultValue: false |
