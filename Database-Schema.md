@@ -1,4 +1,4 @@
-![Screenshot (65)](https://user-images.githubusercontent.com/73143747/170759231-99d81888-3833-4688-baa9-9c6d71a669f1.png)
+![Screenshot (66)](https://user-images.githubusercontent.com/73143747/170764832-fcaaa94b-8894-4515-a6f6-ca8cabd101a5.png)
 
 ##  `users`
 
@@ -73,4 +73,15 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
+* `campusId` references `Campuses` table
+
+## `favorites`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| userId | integer | not null, foreign key |
+| campusId | integer | not null, foreign key |
+
+* `userId` references `Users` table
 * `campusId` references `Campuses` table
