@@ -1,4 +1,4 @@
-![Screenshot (64)](https://user-images.githubusercontent.com/73143747/170741358-abe220fb-eb11-4e11-b546-e42ff71a7037.png)
+![Screenshot (65)](https://user-images.githubusercontent.com/73143747/170759231-99d81888-3833-4688-baa9-9c6d71a669f1.png)
 
 ##  `users`
 
@@ -11,7 +11,7 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-## `spots`
+## `campuses`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -36,7 +36,7 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key |
-| spotId | integer | not null, foreign key |
+| campusId | integer | not null, foreign key |
 | date | datetime | not null |
 | startTime | datetime | not null |
 | endTime | datetime | not null |
@@ -44,7 +44,7 @@
 | updatedAt | date | not null |
 
 * `userId` references `Users` table
-* `spotId` references `Spots` table
+* `campusId` references `Campuses` table
 
 
 ## `reviews`
@@ -52,7 +52,7 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| spotId | integer | not null, foreign key |
+| campusId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 | review | varchar | not null |
 | rating | integer | not null |
@@ -61,16 +61,16 @@
 
 
 * `userId` references `Users` table
-* `spotId` references `Spots` table
+* `campusId` references `Campuses` table
 
 ## `images`
 
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| spotId | integer | not null, foreign key |
+| campusId | integer | not null, foreign key |
 | url | varchar | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-* `spotId` references `Spots` table
+* `campusId` references `Campuses` table
